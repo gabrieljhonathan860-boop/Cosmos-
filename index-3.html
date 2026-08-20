@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>COSMOS - Blog do Espaço</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:Arial,sans-serif;background:#070914;color:white}
+header{padding:25px;background:linear-gradient(135deg,#171338,#08091a);border-bottom:1px solid #29264f}
+nav{display:flex;justify-content:space-between;align-items:center;max-width:1000px;margin:auto}
+.logo{font-size:25px;font-weight:bold}.logo span{color:#8175ff}
+nav a{color:#ddd;text-decoration:none;margin-left:20px}
+.hero{max-width:900px;margin:100px auto;text-align:center}
+.tag{color:#9389ff;font-size:14px}.hero h1{font-size:50px;margin:20px 0}.hero p{color:#aaaec4;font-size:18px}
+.container{width:90%;max-width:1000px;margin:auto}h2{margin-bottom:10px}.subtitle{color:#9295aa;margin-bottom:30px}
+.articles{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{background:#101322;border:1px solid #252941;border-radius:15px;padding:25px;transition:.3s}
+.card:hover{transform:translateY(-5px);border-color:#7569e8}
+.icon{font-size:45px;margin-bottom:15px}.category{color:#8f84ff;font-size:13px;font-weight:bold}
+.card h3{margin:10px 0;font-size:21px}.card p{color:#a8abbd}
+.button{display:inline-block;margin-top:18px;padding:10px 15px;background:#6d61dd;color:white;text-decoration:none;border-radius:8px}
+.about{margin:70px 0;padding:30px;background:#101322;border-radius:15px}.about p{color:#a8abbd;margin-top:10px}
+footer{text-align:center;padding:40px;border-top:1px solid #202338;color:#777b91}footer strong{color:white}
+@media(max-width:750px){.articles{grid-template-columns:1fr}nav a{display:none}.hero h1{font-size:38px}}
+</style>
+</head>
+<body>
+<header><nav><div class="logo">COS<span>MOS</span></div><div><a href="#artigos">Artigos</a><a href="#sobre">Sobre</a></div></nav>
+<div class="hero"><span class="tag">BLOG • UNIVERSO</span><h1>Descubra os mistérios do espaço.</h1><p>Curiosidades, planetas, estrelas e fenômenos que tornam o universo tão fascinante.</p></div></header>
+<main class="container">
+<section id="artigos"><h2>🚀 Artigos em destaque</h2><p class="subtitle">Conheça alguns dos maiores mistérios do universo.</p>
+<div class="articles">
+<article class="card"><div class="icon">🌌</div><span class="category">MISTÉRIOS</span><h3>O que existe dentro de um buraco negro?</h3><p>Buracos negros são regiões do espaço onde a gravidade é extremamente forte.</p><a class="button" href="#">Ler artigo →</a></article>
+<article class="card"><div class="icon">🪐</div><span class="category">PLANETAS</span><h3>Existem outros planetas como a Terra?</h3><p>Cientistas já descobriram milhares de planetas fora do nosso Sistema Solar.</p><a class="button" href="#">Ler artigo →</a></article>
+<article class="card"><div class="icon">⭐</div><span class="category">ESTRELAS</span><h3>Como nascem as estrelas?</h3><p>Estrelas surgem de enormes regiões de gás e poeira presentes no espaço.</p><a class="button" href="#">Ler artigo →</a></article>
+<article class="card"><div class="icon">🌠</div><span class="category">CURIOSIDADES</span><h3>O universo está sempre se expandindo?</h3><p>A expansão do universo é uma das descobertas mais importantes da astronomia moderna.</p><a class="button" href="#">Ler artigo →</a></article>
+<article class="card"><div class="icon">☀️</div><span class="category">SOL</span><h3>O que aconteceria se o Sol desaparecesse?</h3><p>O Sol é a estrela que fornece energia para grande parte dos processos que acontecem na Terra.</p><a class="button" href="#">Ler artigo →</a></article>
+<article class="card"><div class="icon">👽</div><span class="category">VIDA</span><h3>Será que existe vida fora da Terra?</h3><p>A possibilidade de vida em outros mundos continua sendo uma das maiores perguntas da ciência.</p><a class="button" href="#">Ler artigo →</a></article>
+</div></section>
+<section class="about" id="sobre"><h2>🔭 Sobre o Cosmos</h2><p>O Cosmos é um blog criado para apresentar curiosidades sobre astronomia de uma maneira simples, divertida e fácil de entender.</p></section>
+</main>
+<footer>COSMOS © 2026 — Explorando o universo.<br><br>Blog criado por <strong>Jhonatan</strong> e <strong>Inteligência Artificial</strong> 🤖</footer>
+</body>
+</html>
